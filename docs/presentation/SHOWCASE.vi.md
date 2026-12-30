@@ -15,7 +15,6 @@ Tải về: [PowerPoint](hitechcloud-hostbill-ssl-vi.pptx) · [PDF](hitechcloud-
 | Chứng chỉ đặt bằng tay, đến hạn lại dễ quên gia hạn | Create tự đặt đơn và trả bằng số dư của bạn |
 | Thanh toán lỗi dễ thành đặt trùng đơn | Chạy lại Create chỉ trả hoá đơn còn mở |
 | Khách phải hỏi hỗ trợ xem chứng chỉ đã cấp chưa | Trạng thái xác thực và nút tải chứng chỉ ở trang dịch vụ |
-| Bảng báo đã tạm ngưng nhưng dịch vụ vẫn chạy mà không ai biết | Ghi chú hoặc thông báo lỗi nêu rõ dịch vụ vẫn chạy và tính tiền |
 
 ## Module HostBill làm được gì
 
@@ -52,7 +51,7 @@ unzip hitechcloud-hostbill-ssl-<version>.zip \
 #   password: API token (empty = core token)
 ```
 
-## Kiểm những điều này trước khi bán
+## Cần kiểm tra trước khi bán
 
 - **Bắt buộc có plugin lõi.** Cài hitechcloud-hostbill-core trước: HostBill chạy PHP 8.1 đến 8.4
 - **Terminate là yêu cầu huỷ.** Yêu cầu huỷ được gửi đi, cuối kỳ hoặc ngay, và được báo là đã gửi yêu cầu

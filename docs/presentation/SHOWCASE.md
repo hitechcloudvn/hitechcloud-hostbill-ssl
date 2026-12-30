@@ -15,7 +15,6 @@ Download: [PowerPoint](hitechcloud-hostbill-ssl-en.pptx) · [PDF](hitechcloud-ho
 | Certificates are ordered by hand and renewals are forgotten | Create places the order and pays it from your credit |
 | A failed payment can turn into a second order | Running Create again only pays the open invoice |
 | Customers ask support whether the certificate is issued | Validation status and certificate download on the service page |
-| The panel says suspended while the service keeps running unnoticed | The note or error states that the service is still running and billed |
 
 ## What the HostBill module does
 
